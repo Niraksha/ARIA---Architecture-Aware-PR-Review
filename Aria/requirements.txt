@@ -1,0 +1,14 @@
+langgraph
+langchain
+langchain-groq
+langchain-core
+langchain-community
+chromadb
+sentence-transformers
+slack-sdk
+slack-bolt
+PyGithub
+python-dotenv
+gitpython
+fastapi
+uvicorn
