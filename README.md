@@ -260,9 +260,3 @@ Planned improvements include:
 * IDE plugins for VS Code
 * CI/CD integration
 * Advanced security auditing
-
-* Demo GIF section
-* Badges (build, license, Python version)
-* A powerful **project pitch section**
-
-That will make your repo look **like a top AI project**.
